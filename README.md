@@ -12,7 +12,7 @@ An automated mechatronic sorting system developed as a university team project. 
 <img width="1155" height="648" alt="Screenshot 2026-12-25 150142" src="https://github.com/user-attachments/assets/4afbc6c7-b5f4-4cbb-b38b-c6053459b7c7" />
 
 ## Hardware Build
-https://github.com/user-attachments/assets/fd8b2a73-5799-4e50-a1db-2b3b9677233e
+https://github.com/user-attachments/assets/7f4e6598-7bc8-49ea-8f18-22cc3add4320
 
 ## Tech Stack
 - **CAD:** Autodesk Inventor
