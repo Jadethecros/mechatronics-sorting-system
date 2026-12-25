@@ -16,6 +16,9 @@ https://github.com/user-attachments/assets/7f4e6598-7bc8-49ea-8f18-22cc3add4320
 
 ## Tech Stack
 - **CAD:** Autodesk Inventor
-- **Manufacturing:** 3D Printing
-- **Electronics:** Microcontroller, Servo Motors, RGB Sensor
-- **Team:** University Mechatronics Practical Project
+- **Manufacturing:** 3D Printing (PLA/PETG)
+- **Hardware & Electronics:** ESP32 on a custom university carrier board (Chair of Mechatronics), Servo Motors, RGB Color Sensor
+- **Programming:** C++ (Arduino IDE)
+
+## Team
+University Mechatronics Practical Project (Universität Augsburg)
