@@ -1,1 +1,2 @@
-*.ino linguist-language=C++
+**.ino linguist-language=C++
+esp32/* linguist-language=C++
